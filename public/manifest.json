@@ -1,0 +1,18 @@
+{
+  "name": "QuietFlow · 静流舱",
+  "short_name": "QuietFlow",
+  "description": "专为高敏感人群（HSP）设计的低刺激专注力训练与心流学习空间",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#121417",
+  "theme_color": "#121417",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
